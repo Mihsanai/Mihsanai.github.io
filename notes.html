@@ -15,6 +15,19 @@
 <main class="wrap">
 <section class="hero"><div class="eyebrow">STUDY ARCHIVE · বাংলা</div><h1>আপেক্ষিকতা ও গণিতের<br>অধ্যয়ন-নোট</h1><p class="lead">এই আর্কাইভের লক্ষ্য হলো Special Relativity (SR), General Relativity (GR) এবং GR-এর গাণিতিক ভিত্তি ধাপে ধাপে বাংলায় শেখার উপযোগী করে সাজানো। মূল কোর্সের ক্রম, পরিভাষা ও গাণিতিক কাঠামো যথাসম্ভব অক্ষুণ্ণ রাখা হবে।</p><span class="pill">বাংলা ব্যাখ্যা</span><span class="pill">মূল উৎসের উল্লেখ</span><span class="pill">ধাপে ধাপে সংযোজন</span></section>
 
+<section class="section" id="lecture-1-bn">
+<h2>Lecture 1 — পরিচিতি: পদার্থবিজ্ঞানের জ্যামিতিক দৃষ্টিভঙ্গি</h2>
+<p class="muted">নিচের অংশটি MIT 8.962 Spring 2020 Lecture Guide-এর Lecture 1 synopsis-এর বাংলা অনুবাদ। এটি পূর্ণ lecture handout নয়; এটি ওই lecture-এর বিষয়বস্তুর সংক্ষিপ্ত বিবরণ।</p>
+<article class="card">
+<h3>বাংলা অনুবাদ</h3>
+<p>প্রথম বক্তৃতায় পরিচিতি এবং পদার্থবিজ্ঞানের জ্যামিতিক দৃষ্টিভঙ্গি আলোচনা করা হয়। এখানে Lorentz transformation এবং Lorentz-অপরিবর্তিত ব্যবধান (Lorentz-invariant interval) পুনরালোচনা করা হয়। এই আলোচনা থেকে দুটি ঘটনার মধ্যবর্তী স্থান-কালিক সরণকে “4-vector” \\(\\Delta \\vec{x}\\) হিসেবে সংজ্ঞায়িত করা হয়। 4-vector-এর সংজ্ঞা হলো—এমন একটি রাশি, যার উপাদানগুলো বিভিন্ন জড় প্রসঙ্গ কাঠামোর (inertial reference frame) মধ্যে ঠিক সেই নিয়মে রূপান্তরিত হয়, যেভাবে \\(\\Delta \\vec{x}\\)-এর উপাদানগুলো রূপান্তরিত হয়। এরপর উপাদান-লেখার পদ্ধতি পরিচয় করানো হয়: \\(\\vec A=(A^0,A^1,A^2,A^3)\\), যাকে সংক্ষেপে \\(A^\\alpha\\) লেখা হয়। পাশাপাশি basis vector-এর সংজ্ঞা, দুটি four-vector-এর inner product-এর সংজ্ঞা এবং এই inner product ব্যবহার করে metric tensor \\(\\eta_{\\alpha\\beta}\\) সংজ্ঞায়িত করার পদ্ধতি আলোচনা করা হয়।</p>
+<h3>সহজ ব্যাখ্যা</h3>
+<p>এই lecture-এর মূল উদ্দেশ্য হলো—Special Relativity-কে শুধু Lorentz transformation-এর সূত্র হিসেবে না দেখে, স্থান-কালের জ্যামিতি হিসেবে বোঝা। একই ঘটনার স্থানাঙ্ক পর্যবেক্ষকভেদে বদলাতে পারে; কিন্তু ঘটনাগুলোর মধ্যকার উপযুক্ত জ্যামিতিক সম্পর্ক অপরিবর্তিত থাকে। সেই সম্পর্ককে গাণিতিকভাবে ধরতে 4-vector, inner product এবং metric tensor ব্যবহার করা হয়।</p>
+</article>
+<p class="source">মূল উৎস: Scott Hughes, <em>Guide to and brief synopsis of 8.962 lectures, Spring 2020</em>, Lecture 1, p. 1. <a href="https://ocw.mit.edu/courses/8-962-general-relativity-spring-2020/">MIT OpenCourseWare course page ↗</a> · <a href="https://ocw.mit.edu/courses/8-962-general-relativity-spring-2020/743631236d2866f6ba129f06110d8b1a_MIT8_962S20_guide.pdf">Original lecture guide PDF ↗</a></p>
+<p class="muted">অনুবাদ: Mohammed Mihsan Abedin. পরিবর্তিত/অনূদিত সংস্করণ; MIT, MIT OCW বা কোর্স-শিক্ষকের অনুমোদিত অনুবাদ নয়। মূল উপাদান MIT OpenCourseWare-এর CC BY-NC-SA 4.0 লাইসেন্সের অধীনে; এই অনুবাদও একই লাইসেন্সে শেয়ার করা হচ্ছে।</p>
+</section>
+
 <section class="section"><h2>১. GR-এর জন্য প্রয়োজনীয় গণিত</h2><p class="muted">সব Calculus কোর্সের প্রতিটি অধ্যায় GR-এর জন্য সমান জরুরি নয়। নিচের বিষয়গুলোকে GR-এ ব্যবহারের ভিত্তিতে অগ্রাধিকার দেওয়া হয়েছে।</p>
 <div class="grid">
 <article class="card"><h3>Calculus I — এক চলকের ক্যালকুলাস</h3><p>ফাংশন, সীমা, অন্তরকলন, সমাকলন, ধারার প্রাথমিক ধারণা এবং সাধারণ differential equation-এর ভিত্তি। এগুলো পরিবর্তন, হার ও গতির গাণিতিক বর্ণনা বুঝতে সাহায্য করে।</p><a href="https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/">মূল কোর্স: MIT 18.01SC ↗</a></article>
