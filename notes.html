@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="বাংলায় General Relativity, Special Relativity এবং প্রয়োজনীয় গণিতের অধ্যয়ন-নোট ও পাঠক্রম।">
+<title>বাংলা অধ্যয়ন-নোট | Mihsan Abedin</title>
+<style>
+:root{--bg:#080d16;--panel:#111c2b;--line:#273344;--text:#edf3fa;--muted:#a3b0c0;--gold:#d8bd83;--blue:#8fb8d8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.85 system-ui,"Noto Sans Bengali",sans-serif}
+.wrap{width:min(1040px,calc(100% - 36px));margin:auto}header{border-bottom:1px solid var(--line);background:#080d16;position:sticky;top:0}.nav{height:68px;display:flex;justify-content:space-between;align-items:center}.brand{color:var(--gold);text-decoration:none;font:17px Georgia}.nav a:last-child{color:var(--muted);font-size:13px;text-decoration:none}
+.hero{padding:65px 0 45px;border-bottom:1px solid var(--line)}.eyebrow{color:var(--gold);font-size:11px;letter-spacing:.15em}h1,h2,h3{font-weight:500}h1{font:clamp(35px,6vw,58px)/1.25 Georgia;margin:14px 0}h2{font:30px Georgia;margin:0 0 15px}h3{font-size:20px;color:var(--gold);margin:0 0 8px}.lead{max-width:760px;color:#c1ccd8}.section{padding:45px 0;border-bottom:1px solid var(--line)}.muted{color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:3px}.card p{margin:8px 0;color:#c0cad6;font-size:14px}.card a,.source a{color:var(--blue);text-decoration:none}.card a:hover,.source a:hover{text-decoration:underline}.pill{display:inline-block;color:var(--gold);border:1px solid #d8bd8355;padding:2px 8px;font-size:11px;margin:4px 5px 4px 0}.list{padding-left:22px}.list li{padding:5px 0;color:#c0cad6}.notice{border-left:3px solid var(--gold);background:#d8bd830d;padding:15px 18px;color:#c5cfda;font-size:13px}.source{font-size:12px;color:var(--muted);margin-top:12px}footer{padding:24px 0;color:var(--muted);font-size:11px}@media(max-width:650px){.grid{grid-template-columns:1fr}.hero{padding-top:42px}}
+</style></head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="index.html">MIHSAN ABEDIN</a><a href="index.html">← মূল ওয়েবসাইটে ফিরে যাও</a></div></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">STUDY ARCHIVE · বাংলা</div><h1>আপেক্ষিকতা ও গণিতের<br>অধ্যয়ন-নোট</h1><p class="lead">এই আর্কাইভের লক্ষ্য হলো Special Relativity (SR), General Relativity (GR) এবং GR-এর গাণিতিক ভিত্তি ধাপে ধাপে বাংলায় শেখার উপযোগী করে সাজানো। মূল কোর্সের ক্রম, পরিভাষা ও গাণিতিক কাঠামো যথাসম্ভব অক্ষুণ্ণ রাখা হবে।</p><span class="pill">বাংলা ব্যাখ্যা</span><span class="pill">মূল উৎসের উল্লেখ</span><span class="pill">ধাপে ধাপে সংযোজন</span></section>
+
+<section class="section"><h2>১. GR-এর জন্য প্রয়োজনীয় গণিত</h2><p class="muted">সব Calculus কোর্সের প্রতিটি অধ্যায় GR-এর জন্য সমান জরুরি নয়। নিচের বিষয়গুলোকে GR-এ ব্যবহারের ভিত্তিতে অগ্রাধিকার দেওয়া হয়েছে।</p>
+<div class="grid">
+<article class="card"><h3>Calculus I — এক চলকের ক্যালকুলাস</h3><p>ফাংশন, সীমা, অন্তরকলন, সমাকলন, ধারার প্রাথমিক ধারণা এবং সাধারণ differential equation-এর ভিত্তি। এগুলো পরিবর্তন, হার ও গতির গাণিতিক বর্ণনা বুঝতে সাহায্য করে।</p><a href="https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/">মূল কোর্স: MIT 18.01SC ↗</a></article>
+<article class="card"><h3>Calculus II / Multivariable Calculus</h3><p>আংশিক অন্তরকলন, বহু চলকের ফাংশন, দ্বি- ও ত্রি-সমাকলন, ভেক্টর ক্যালকুলাস, line integral, surface integral এবং divergence theorem। GR-এ ক্ষেত্র, স্থানাঙ্ক ও conservation law বোঝার জন্য এগুলো গুরুত্বপূর্ণ।</p><a href="https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/">মূল কোর্স: MIT 18.02SC ↗</a></article>
+<article class="card"><h3>Linear Algebra</h3><p>ভেক্টর স্পেস, basis, linear transformation, matrix, eigenvalue এবং tensor-এর প্রাথমিক গাণিতিক ভাষা।</p><a href="https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/">মূল কোর্স: MIT 18.06SC ↗</a></article>
+<article class="card"><h3>Differential Equations</h3><p>সাধারণ ও আংশিক differential equation, প্রাথমিক শর্ত এবং boundary-value problem। জিওডেসিক, field equation ও perturbation-এর মতো বিষয় বুঝতে এটি দরকার।</p><a href="https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/">মূল কোর্স: MIT 18.03SC ↗</a></article>
+<article class="card"><h3>Vector Calculus ও Integral Theorems</h3><p>Gradient, divergence, curl, flux, Green-এর উপপাদ্য, Stokes-এর উপপাদ্য এবং divergence theorem—স্থানীয় সমীকরণকে সমাকলন আকারে প্রকাশের জন্য দরকারি।</p><a href="https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/">MIT 18.02SC study materials ↗</a></article>
+<article class="card"><h3>Lagrangian ও Action Principle</h3><p>কোনো গতিপথকে একটি action-এর মাধ্যমে বর্ণনা, Euler–Lagrange equation এবং variational principle। GR-এ geodesic ও Einstein field equation-এর কিছু formulation-এ এই ধারণাগুলো ব্যবহৃত হয়।</p><span class="muted">এ অংশের বাংলা নোট পরে যুক্ত হবে।</span></article>
+</div></section>
+
+<section class="section"><h2>২. Special Relativity (SR)</h2><p>SR অংশে স্থান-কাল, Lorentz transformation, spacetime interval, four-vector, four-velocity, four-momentum, metric tensor, 1-form, tensor এবং relativistic electrodynamics ধারাবাহিকভাবে সাজানো হবে।</p>
+<div class="notice">প্রস্তাবিত মূল পাঠ: MIT 8.033, Fall 2024 — Scott Hughes-এর lecture notes। এই কোর্সে SR-এর পাশাপাশি GR-এর প্রাথমিক ধারণাও আছে।</div>
+<p class="source"><a href="https://ocw.mit.edu/courses/8-033-introduction-to-relativity-and-spacetime-physics-fall-2024/pages/lecture-notes/">MIT 8.033 Lecture Notes — মূল উৎস ↗</a></p></section>
+
+<section class="section"><h2>৩. General Relativity (GR)</h2><p>GR নোটগুলো প্রথমে spacetime geometry ও tensor calculus, পরে curvature ও Einstein field equation, এবং শেষে astrophysical applications—এই ধারায় সাজানো হবে।</p>
+<div class="grid">
+<article class="card"><h3>ভিত্তি: স্থান-কাল ও টেনসর</h3><p>Spacetime geometry, vectors and tensors, 4-vectors, 1-forms, basis objects, index raising/lowering এবং conservation laws।</p><span class="pill">Lectures 1–4</span></article>
+<article class="card"><h3>Covariant Derivative ও Curvature</h3><p>Christoffel symbol, covariant derivative, locally flat regions, equivalence principle, parallel transport, Lie transport এবং Killing equation।</p><span class="pill">Lectures 5–8</span></article>
+<article class="card"><h3>Geodesics ও Einstein Equation</h3><p>Geodesic motion, action principle, Riemann tensor, Ricci tensor, Einstein tensor, geodesic deviation, Bianchi identity এবং gravity-এর field equation।</p><span class="pill">Lectures 9–13</span></article>
+<article class="card"><h3>Linearized Gravity ও Gravitational Waves</h3><p>Weak-field approximation, gauge freedom, gravitational wave equation, radiative solutions এবং quadrupole formula।</p><span class="pill">Lectures 14–17</span></article>
+<article class="card"><h3>Cosmology ও Compact Objects</h3><p>Robertson–Walker metric, Friedmann equations, redshift, Schwarzschild solution এবং TOV equations।</p><span class="pill">Lectures 18–21</span></article>
+<article class="card"><h3>Black Holes ও Numerical Relativity</h3><p>Event horizon, physical versus coordinate singularity, black-hole orbits, Kerr geometry, post-Newtonian expansion এবং numerical relativity।</p><span class="pill">Lectures 22–26</span></article>
+</div>
+<p class="source">মূল কোর্স: <a href="https://web.mit.edu/sahughes/www/8.962/index.html">Scott A. Hughes — MIT 8.962 Spring 2024 notes ↗</a>। এই পৃষ্ঠায় ১–১৭ নম্বর lecture-এর টাইপ করা নোট এবং ১৮ নম্বর থেকে handwritten notes দেওয়া আছে। <a href="https://ocw.mit.edu/courses/8-962-general-relativity-spring-2020/">MIT OCW 8.962 Spring 2020 course page ↗</a>।</p></section>
+
+<section class="section"><h2>৪. অনুবাদ ও প্রকাশ-নীতি</h2><div class="notice">এই আর্কাইভে কোন লেখা সরাসরি অনুবাদ, কোনটি নিজস্ব ব্যাখ্যা, আর কোনটি শুধু মূল কোর্সের সারসংক্ষেপ—তা আলাদা করে চিহ্নিত করা হবে। কোনো উৎসের লাইসেন্সে অনুবাদ/পুনঃপ্রকাশের অনুমতি স্পষ্ট না থাকলে তার পূর্ণ অনুবাদ কপি করে প্রকাশ করা হবে না; বরং নিজস্ব ভাষায় ব্যাখ্যা এবং মূল উৎসের লিংক দেওয়া হবে।</div><p class="muted">MIT OpenCourseWare-এর অনেক কোর্স CC BY-NC-SA লাইসেন্সে প্রকাশিত হলেও প্রতিটি কোর্স ও উপাদানের লাইসেন্স আলাদাভাবে যাচাই করতে হবে। MIT-এর নাম বা লোগো ব্যবহার করে অনুমোদন/সম্পৃক্ততার ভুল ধারণা তৈরি করা যাবে না।</p><p class="source"><a href="https://ocw.mit.edu/pages/terms-of-use/">MIT OpenCourseWare Terms of Use ↗</a></p></section>
+</main><footer><div class="wrap">© Mohammed Mihsan Abedin · Independent study archive · Sources are credited at each section.</div></footer>
+</body></html>
