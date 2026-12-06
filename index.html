@@ -116,6 +116,22 @@ h1{font-size:clamp(42px,12vw,58px)}
 .stats span{letter-spacing:.04em}
 }
 
+
+/* Desktop outer frame refinement + compact mobile navigation icon */
+@media(min-width:761px){
+ .site-shell{width:min(1390px,calc(100% - 88px));margin:44px auto;border:1px solid #46546a;border-radius:24px;box-shadow:0 0 0 1px #ffffff0b,0 28px 90px #080d18a8}
+}
+@media(min-width:761px) and (max-width:1100px){
+ .site-shell{width:calc(100% - 48px);margin:24px auto}
+}
+.menu{width:42px;height:38px;padding:0;display:none;align-items:center;justify-content:center;flex-direction:column;gap:5px;border:1px solid #424242;border-radius:7px;background:#0c0c0c}
+.menu span{display:block;width:17px;height:1.5px;border-radius:2px;background:#f4f4f4;transition:transform .2s,opacity .2s}
+.menu.active span:first-child{transform:translateY(6.5px) rotate(45deg)}
+.menu.active span:nth-child(2){opacity:0}
+.menu.active span:last-child{transform:translateY(-6.5px) rotate(-45deg)}
+@media(max-width:760px){.menu{display:flex}}
+@media(max-width:540px){.site-shell{border:1px solid #303b4d}}
+
 </style>
 </head>
 <body>
@@ -124,7 +140,7 @@ h1{font-size:clamp(42px,12vw,58px)}
 <a class="brand" href="#home"><span class="brandmark"><span>M</span></span><span class="brandname">MIHSAN ABEDIN<small>SPACETIME · GEOMETRY · PHYSICS</small></span></a>
 <div class="navright"><nav class="links" id="navlinks">
 <a href="#about">About</a><a href="#research">Research</a><a href="#learn">Learn GR</a><a href="#challenge">GR Challenge</a><a href="#collaborate">Work With Us</a><a href="#academies">Academies</a><a href="#notes">Notes</a><a href="#contact">Contact</a>
-</nav><button class="lang" id="lang">বাংলা</button><button class="menu" id="menu" aria-label="Open navigation">MENU</button></div>
+</nav><button class="lang" id="lang">বাংলা</button><button class="menu" id="menu" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button></div>
 </div></header>
 <main>
 <section class="wrap hero" id="home">
@@ -201,7 +217,7 @@ h1{font-size:clamp(42px,12vw,58px)}
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
 document.getElementById('lang').addEventListener('click',function(){const bn=document.body.classList.toggle('bn');this.textContent=bn?'English':'বাংলা';document.documentElement.lang=bn?'bn':'en';});
-document.getElementById('menu').addEventListener('click',function(){const nav=document.getElementById('navlinks');nav.classList.toggle('open');this.textContent=nav.classList.contains('open')?'CLOSE':'MENU';});
-document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>{document.getElementById('navlinks').classList.remove('open');document.getElementById('menu').textContent='MENU';}));
+document.getElementById('menu').addEventListener('click',function(){const nav=document.getElementById('navlinks');const opened=nav.classList.toggle('open');this.classList.toggle('active',opened);this.setAttribute('aria-expanded',String(opened));this.setAttribute('aria-label',opened?'Close navigation':'Open navigation');});
+document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>{document.getElementById('navlinks').classList.remove('open');const menu=document.getElementById('menu');menu.classList.remove('active');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open navigation');}));
 </script>
 </body></html>
