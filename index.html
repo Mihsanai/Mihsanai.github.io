@@ -40,9 +40,86 @@ body.bn .inline-bn{display:inline!important} .inline-bn{display:none}
 @media(max-width:980px){.links{gap:11px}.links a{font-size:9px}.navright{gap:10px}.hero{gap:15px}.grid3{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){.wrap{width:calc(100% - 34px)}.nav{min-height:68px}.menu{display:block}.navright{margin-left:auto}.links{display:none;position:absolute;top:68px;left:0;right:0;background:#09111e;padding:18px 22px 22px;border-bottom:1px solid var(--line);grid-template-columns:repeat(2,1fr);gap:16px}.links.open{display:grid}.links a{font-size:11px}.hero{grid-template-columns:1fr;padding-top:65px;min-height:0}.hero-art{height:370px}.spacecore{width:315px}.profile-grid{grid-template-columns:1fr;gap:28px}.path{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.section-intro{margin-top:14px}.stats .stat{padding:14px 10px}.stats b{font-size:18px}}
 @media(max-width:540px){.brandname{font-size:9px}.hero{padding-top:48px}.hero-art{height:310px}.spacecore{width:265px}.singularity{width:78px;height:78px}.artnote{font-size:12px;bottom:4px}.artmeta{bottom:4px;font-size:7px}.grid3,.split{grid-template-columns:1fr}.path{grid-template-columns:1fr 1fr}.stats{margin-top:10px}.stat span{font-size:7px}.stat b{font-size:16px}.section-head h2{font-size:37px}section.block{padding:66px 0}.challenge{padding:20px}.challenge-top{display:block}.difficulty{display:inline-block;margin-top:10px}.timeline-item{grid-template-columns:1fr;gap:5px}.contact{display:block}.contact .btn{margin-top:18px}.foot{display:block}.foot span{display:block;margin:6px 0}.quote-block{padding:26px}}
+
+/* Reference-inspired cinematic black-hole landing page */
+:root{--bg:#050505;--panel:#0a0a0a;--panel2:#101010;--line:#242424;--ink:#f5f5f5;--muted:#999;--gold:#3978ff;--cyan:#a8c9ff}
+html{scroll-padding-top:75px}
+body{background:#202a3d;color:#f5f5f5;font-family:Inter,Arial,sans-serif}
+body:before,body:after{display:none}
+.site-shell{width:min(1270px,calc(100% - 8vw));margin:5vw auto;background:#050505;border:1px solid #151515;border-radius:23px;overflow:hidden;position:relative;isolation:isolate;box-shadow:0 28px 90px #080d18a8}
+.site-shell:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.35;background-image:radial-gradient(1px 1px at 12% 18%,#fff 98%,transparent),radial-gradient(1px 1px at 24% 42%,#fff 98%,transparent),radial-gradient(1px 1px at 72% 19%,#fff 98%,transparent),radial-gradient(1px 1px at 89% 35%,#fff 98%,transparent),radial-gradient(1px 1px at 58% 51%,#fff 98%,transparent),radial-gradient(1px 1px at 34% 12%,#fff 98%,transparent),radial-gradient(1px 1px at 94% 72%,#fff 98%,transparent),radial-gradient(1px 1px at 8% 67%,#fff 98%,transparent);background-size:100% 100%}
+header{background:#050505eF;border-bottom:1px solid #ffffff0b}
+.nav{min-height:75px;padding:0 34px}
+.brandmark{border:0;color:#fff;width:30px;height:30px;font-size:21px}
+.brandname{color:#fff;letter-spacing:.08em}.brandname small{color:#858585}
+.links{gap:25px}.links a{color:#a7a7a7;font-size:9px;letter-spacing:.1em;text-transform:uppercase}.links a:hover{color:#fff}
+.lang,.menu{border-color:#333;background:#111;color:#fff}
+.hero{display:block;text-align:center;position:relative;min-height:780px;padding:84px 24px 0;overflow:hidden}
+.hero>div:first-child{position:relative;z-index:3}
+.eyebrow{color:#858585;font-size:9px;letter-spacing:.24em}
+.eyebrow:before{background:#3978ff}
+h1{font:400 clamp(46px,6.2vw,76px)/.99 Inter,Arial,sans-serif;letter-spacing:-.065em;margin:26px auto 20px;max-width:800px;color:#f6f6f6}
+h1 em{color:#777;font-style:normal}
+.lead{font-size:12px;line-height:1.8;color:#999;max-width:520px;margin:0 auto}
+.cta{justify-content:center;margin-top:23px}
+.btn{background:#2865ee;border-color:#2865ee;color:white;border-radius:8px;padding:12px 20px;font-size:9px;letter-spacing:.07em;box-shadow:0 5px 20px #1c55d533}
+.btn:hover{background:#4079ff;border-color:#4079ff;box-shadow:0 8px 25px #2865ee55}
+.btn.ghost{background:transparent;color:#ddd;border-color:#414141;box-shadow:none}
+.btn.ghost:hover{border-color:#fff;color:#fff}
+.hero-art{position:absolute;left:0;right:0;bottom:0;height:365px;display:block;pointer-events:none}
+.blackhole-scene{position:absolute;left:50%;bottom:-30px;transform:translateX(-50%);width:min(100%,1040px);height:360px;overflow:hidden}
+.disk{position:absolute;left:50%;top:52%;width:92%;height:43%;transform:translate(-50%,-50%) rotate(-2deg);border-radius:50%;background:radial-gradient(ellipse at center,transparent 0 21%,#fff 23%,#f4f4f4 26%,#aaa 30%,#fff 36%,#ddd 41%,#777 46%,transparent 60%);filter:contrast(1.5)}
+.disk:after{content:"";position:absolute;inset:0;border-radius:50%;background-image:radial-gradient(#050505 1px,transparent 1.7px);background-size:5px 5px;mix-blend-mode:multiply;opacity:.9}
+.disk-back{z-index:1;top:49%;height:42%;filter:blur(1px) contrast(1.7)}
+.disk-front{z-index:4;top:59%;height:26%;background:radial-gradient(ellipse at center,transparent 0 27%,#fff 31%,#aaa 37%,#eee 44%,transparent 65%);opacity:.85;filter:contrast(1.7)}
+.blackhole-core{position:absolute;z-index:3;left:50%;top:52%;transform:translate(-50%,-50%);width:180px;height:135px;border-radius:50%;background:#030303;box-shadow:0 0 35px 16px #000,0 0 0 2px #080808;display:grid;place-items:center}
+.blackhole-core span{font-size:24px;color:#fff;text-shadow:0 0 15px white}
+.disk-glow{position:absolute;z-index:2;left:50%;top:56%;transform:translate(-50%,-50%);width:74%;height:32%;border-radius:50%;box-shadow:0 0 35px 13px #fff8;opacity:.25}
+.jet{position:absolute;z-index:2;left:50%;transform:translateX(-50%);width:30px;height:170px;background:radial-gradient(ellipse,#fff 0%,#ddd 18%,#7777 40%,transparent 72%);filter:blur(2px)}
+.jet-top{top:-2px}.jet-bottom{bottom:-95px}
+.artmeta{position:absolute;right:30px;bottom:16px;color:#555;font-size:8px;letter-spacing:.2em}
+.stats{position:relative;z-index:2;border-color:#222}
+.stat{border-color:#222}.stat b{color:#fff}.stat span{color:#777}
+section.block{border-color:#1e1e1e}
+.section-no,.tile-no{color:#8cafff}
+.section-head h2{font-family:Inter,Arial,sans-serif;font-weight:400;letter-spacing:-.05em}
+.section-intro,.prose,.tile p,.feature p,.timeline-item p{color:#999}
+.facts,.fact,.timeline,.timeline-item{border-color:#242424}
+.fact span:first-child,.timeline-item small{color:#777}
+.tile,.feature,.step,.challenge,.contact{background:#0b0b0b;border-color:#282828}
+.tile:hover{border-color:#666}
+.tile:after,.feature:after{border-color:#ffffff12;box-shadow:0 0 0 18px #ffffff05,0 0 0 38px #ffffff03}
+.tag{border-color:#393939;color:#aaa}
+.step{border-top-color:#3978ff}
+.step b,.quote-block em{color:#8aafff}
+.challenge .problem{border-color:#2b2b2b}
+.problem p{background:#111;border-left-color:#3978ff;color:#bbb}
+.difficulty{border-color:#3978ff;color:#8aafff}
+.quote-block{border-color:#333;background:linear-gradient(110deg,#ffffff08,#ffffff02)}
+footer{border-color:#222;color:#666}
+@media(max-width:760px){
+.site-shell{width:calc(100% - 20px);margin:10px auto;border-radius:16px}
+.nav{padding:0 15px}.links{background:#080808;border-color:#222}
+.hero{min-height:710px;padding:72px 16px 0}
+.hero-art{height:300px}.blackhole-scene{height:300px;width:120%}
+.blackhole-core{width:125px;height:95px}
+.artmeta{right:13px;bottom:9px;font-size:7px}
+}
+@media(max-width:540px){
+.site-shell{width:calc(100% - 12px);margin:6px auto;border-radius:13px}
+.hero{min-height:670px;padding-top:66px}
+h1{font-size:clamp(42px,12vw,58px)}
+.hero-art{height:265px}.blackhole-scene{height:265px;width:135%}
+.disk{width:100%;height:39%}.disk-front{height:23%}
+.blackhole-core{width:105px;height:78px}
+.stats .stat{padding:13px 7px}
+.stats span{letter-spacing:.04em}
+}
+
 </style>
 </head>
 <body>
+<div class="site-shell">
 <header><div class="wrap nav">
 <a class="brand" href="#home"><span class="brandmark"><span>M</span></span><span class="brandname">MIHSAN ABEDIN<small>SPACETIME · GEOMETRY · PHYSICS</small></span></a>
 <div class="navright"><nav class="links" id="navlinks">
@@ -58,7 +135,7 @@ body.bn .inline-bn{display:inline!important} .inline-bn{display:none}
 <p class="lead" data-bn>সাধারণ আপেক্ষিকতা, গাণিতিক পদার্থবিজ্ঞান এবং স্থান-কালের গঠন নিয়ে অধ্যয়ন ও গবেষণার একটি প্ল্যাটফর্ম। এখানে শেখার পথ, কঠিন সমস্যা, গবেষণার প্রশ্ন এবং সহযোগিতার সুযোগ তুলে ধরা হয়েছে।</p>
 <div class="cta"><a class="btn" href="#learn"><span data-en>START LEARNING</span><span data-bn>শেখা শুরু করো</span> ↗</a><a class="btn ghost" href="#challenge"><span data-en>TAKE THE GR CHALLENGE</span><span data-bn>GR চ্যালেঞ্জ দেখো</span> ↗</a></div>
 </div>
-<div class="hero-art"><div class="spacecore"><i class="ring"></i><i class="ring r2"></i><i class="ring r3"></i><div class="singularity"></div><i class="orbitdot od1"></i><i class="orbitdot od2"></i><i class="orbitdot od3"></i></div><div class="artnote">“The universe is written<br>in the language of mathematics.”</div><div class="artmeta">GENERAL RELATIVITY / 01</div></div>
+<div class="hero-art" aria-label="Abstract black hole and accretion disk illustration"><div class="blackhole-scene"><div class="jet jet-top"></div><div class="jet jet-bottom"></div><div class="disk disk-back"></div><div class="blackhole-core"><span>✦</span></div><div class="disk disk-front"></div><div class="disk-glow"></div></div><div class="artmeta">SPACETIME / GENERAL RELATIVITY</div></div>
 </section>
 <div class="wrap stats"><div class="stat"><b>01</b><span>Learn the foundations</span></div><div class="stat"><b>02</b><span>Challenge your reasoning</span></div><div class="stat"><b>03</b><span>Explore research together</span></div></div>
 
@@ -120,6 +197,7 @@ body.bn .inline-bn{display:inline!important} .inline-bn{display:none}
 <section class="block" id="contact"><div class="wrap"><div class="section-head"><div><div class="section-no">09 / CORRESPONDENCE</div><h2>Contact</h2></div><p class="section-intro">For educational discussions, website feedback and learning collaboration.</p></div><div class="contact"><div><strong>Mohammed Mihsan Abedin</strong><p>Government Hazi Muhammad Mohsin College · Chattogram, Bangladesh</p><p><a href="mailto:abedinmihsan@gmail.com">abedinmihsan@gmail.com</a></p><p><a href="mailto:02redninja@gmail.com">02redninja@gmail.com</a></p><p><a href="mailto:02blackhackerman@gmail.com">02blackhackerman@gmail.com</a></p><p><a href="https://www.facebook.com/profile.php?id=61590517303045" target="_blank" rel="noopener">Facebook profile ↗</a></p></div><a class="btn" href="mailto:abedinmihsan@gmail.com">SEND AN EMAIL ↗</a></div></div></section>
 </main>
 <footer><div class="wrap foot"><span>© <span id="year"></span> MOHAMMED MIHSAN ABEDIN</span><span>SPACETIME · GEOMETRY · PHYSICS</span></div></footer>
+</div>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
 document.getElementById('lang').addEventListener('click',function(){const bn=document.body.classList.toggle('bn');this.textContent=bn?'English':'বাংলা';document.documentElement.lang=bn?'bn':'en';});
