@@ -16,11 +16,25 @@ section.section{padding:90px 0;border-top:1px solid var(--line)}.head{display:fl
 [data-bn]{display:none}body.bn [data-en]{display:none}body.bn [data-bn]{display:block}
 @media(max-width:800px){.links{gap:12px}.links a{font-size:10px}.hero{grid-template-columns:1fr;padding-top:65px}.art{min-height:330px}.about{grid-template-columns:1fr;gap:30px}.cards{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.wrap{width:calc(100% - 32px)}.nav{padding:12px 0;flex-wrap:wrap}.links{order:3;width:100%;overflow:auto;padding:4px 0 8px}.links a{white-space:nowrap}.hero{padding-top:45px}.orbit{width:265px}.art{min-height:290px}.head{display:block}.intro{margin-top:14px}.cards{grid-template-columns:1fr}section.section{padding:65px 0}.item{grid-template-columns:1fr;gap:6px}.statement{padding:25px}.contact{display:block}.contact .btn{margin-top:18px}.foot{display:block}.foot span{display:block;margin:5px 0}}
+
+/* Research platform additions */
+.platform-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.platform-card{position:relative;overflow:hidden;background:linear-gradient(145deg,#14243a,#0b1422);border:1px solid #34445a;padding:30px;min-height:260px}
+.platform-card:after{content:"";position:absolute;width:210px;height:210px;border:1px solid #8fb8d822;border-radius:50%;right:-90px;top:-90px;box-shadow:0 0 0 22px #8fb8d80a,0 0 0 48px #8fb8d806}
+.platform-card h3{font:400 27px Georgia;margin:15px 0 10px}.platform-card p{color:var(--muted);font-size:12px;max-width:490px}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.pill{border:1px solid #34445a;padding:5px 9px;color:#b9c8d8;font-size:9px;letter-spacing:.08em}
+.challenge{border:1px solid var(--line);background:#0d1726;padding:26px;margin-top:18px}
+.challenge h3{font:400 23px Georgia;margin:7px 0 12px}.challenge p,.challenge li{font-size:12px;color:#b5c2d1}
+.challenge details{border-top:1px solid var(--line);padding:13px 0}.challenge summary{cursor:pointer;color:#e8edf5;font-size:12px}
+.challenge .prompt{padding:12px 15px;background:#111e30;border-left:2px solid var(--gold);margin-top:12px}
+.pathsteps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.pathstep{border-top:1px solid var(--gold);padding:15px 12px 0}.pathstep b{font:18px Georgia;color:var(--gold)}.pathstep p{font-size:11px;color:var(--muted)}
+@media(max-width:800px){.platform-grid{grid-template-columns:1fr}.pathsteps{grid-template-columns:1fr}}
 </style></head>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#home"><span class="mark">M</span><span>MIHSAN ABEDIN<small>INDEPENDENT RESEARCH</small></span></a>
-<nav class="links"><a href="#about">About</a><a href="#research">Research</a><a href="#physics">Physics Academy</a><a href="#mathematics">Mathematics Academy</a><a href="#notes">My Notes</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<nav class="links"><a href="#about">About</a><a href="#research">Research</a><a href="#learn-gr">Learn GR</a><a href="#work-with-us">Work With Us</a><a href="#physics">Physics Academy</a><a href="#mathematics">Mathematics Academy</a><a href="#notes">My Notes</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
 <button class="lang" id="lang">বাংলা</button></div></header>
 <main>
 <section class="wrap hero" id="home"><div>
@@ -55,6 +69,45 @@ section.section{padding:90px 0;border-top:1px solid var(--line)}.head{display:fl
 <div class="item"><div class="date">LONG-TERM DIRECTION</div><div><h3>Independent Research Development</h3><p>Working toward the ability to formulate precise research questions, evaluate existing literature and develop mathematically sound arguments.</p></div></div>
 </div></div></section>
 <section class="section"><div class="wrap"><div class="statement">“A scientific question becomes meaningful when curiosity is joined with <em>clarity, mathematics and evidence.</em>”</div></div></section>
+
+<section class="section" id="learn-gr"><div class="wrap">
+<div class="head"><div><div class="index">09 / LEARN TOGETHER</div><h2>Learn General Relativity with Us</h2></div><p class="intro">A guided learning path from the mathematical foundations to the geometric structure of Einstein's theory.</p></div>
+<div class="platform-grid">
+<article class="platform-card"><div class="num">LEARNING PATH 01</div><h3>Build the foundations</h3><p>Develop the mathematical language required for GR: multivariable calculus, linear algebra, tensors and differential geometry.</p><div class="pills"><span class="pill">CALCULUS</span><span class="pill">LINEAR ALGEBRA</span><span class="pill">TENSORS</span></div><a class="btn alt" href="#mathematics">EXPLORE MATHEMATICS ↗</a></article>
+<article class="platform-card"><div class="num">LEARNING PATH 02</div><h3>Understand spacetime</h3><p>Study special relativity, spacetime intervals, four-vectors, proper time and the geometric meaning of physical quantities.</p><div class="pills"><span class="pill">SPECIAL RELATIVITY</span><span class="pill">FOUR-VECTORS</span></div><a class="btn alt" href="#physics">EXPLORE PHYSICS ↗</a></article>
+<article class="platform-card"><div class="num">LEARNING PATH 03</div><h3>Enter general relativity</h3><p>Progress through manifolds, metric tensors, covariant differentiation, curvature, geodesics and Einstein's field equations.</p><div class="pills"><span class="pill">GEOMETRY</span><span class="pill">CURVATURE</span><span class="pill">EINSTEIN EQUATIONS</span></div><a class="btn alt" href="notes.html">READ STUDY NOTES ↗</a></article>
+<article class="platform-card"><div class="num">LEARNING PATH 04</div><h3>Practice and investigate</h3><p>Work through conceptual questions, derivations and challenging problem sets. Learn to justify every step and interpret the physics.</p><div class="pills"><span class="pill">PROBLEM SETS</span><span class="pill">DERIVATIONS</span><span class="pill">CRITICAL THINKING</span></div><a class="btn alt" href="#gr-challenge">TRY A GR CHALLENGE ↗</a></article>
+</div>
+</div></section>
+
+<section class="section" id="gr-challenge"><div class="wrap">
+<div class="head"><div><div class="index">10 / THINK DEEPLY</div><h2>GR Problem Lab</h2></div><p class="intro">A preview of the style of problems used here: explain assumptions, derive results and interpret what the mathematics means.</p></div>
+<div class="challenge">
+<div class="num">CHALLENGE 01 · GEODESIC MOTION</div>
+<h3>What does the geodesic equation actually tell us?</h3>
+<p>Consider a freely falling massive test particle moving in a spacetime with metric tensor g<sub>μν</sub>.</p>
+<details><summary>Part A — Mathematical structure</summary><div class="prompt">Starting from the point-particle action S = −m ∫ ds, explain how varying the worldline leads to the geodesic equation. State clearly which quantity is held fixed at the endpoints.</div></details>
+<details><summary>Part B — Physical interpretation</summary><div class="prompt">Explain why a freely falling particle can have zero proper acceleration while its spatial coordinates may have nonzero coordinate acceleration. Distinguish coordinate effects from locally measurable acceleration.</div></details>
+<details><summary>Part C — Critical analysis</summary><div class="prompt">The Christoffel symbols can be made to vanish at a point by a suitable coordinate choice. Does this imply that gravity or spacetime curvature vanishes there? Give a mathematical argument.</div></details>
+<p><strong>What a strong solution demonstrates:</strong> a valid derivation, explicit assumptions, correct use of tensor notation and a physically consistent interpretation—not merely a memorised final equation.</p>
+</div>
+<p class="intro" style="margin-top:18px">This is a sample challenge, not yet an online graded examination. A full assessment system with saved submissions, review and feedback will be introduced separately.</p>
+</div></section>
+
+<section class="section" id="work-with-us"><div class="wrap">
+<div class="head"><div><div class="index">11 / COLLABORATION</div><h2>Work With Us</h2></div><p class="intro">Interested in mathematical physics or general relativity? Demonstrate how you think, reason and approach unfamiliar problems.</p></div>
+<div class="platform-grid">
+<article class="platform-card"><div class="num">01 — OPEN APPLICATION</div><h3>Join the research community</h3><p>We welcome motivated learners interested in careful mathematical work, reading scientific literature, checking derivations and developing research questions.</p><div class="pills"><span class="pill">CURIOSITY</span><span class="pill">RIGOUR</span><span class="pill">COLLABORATION</span></div></article>
+<article class="platform-card"><div class="num">02 — SELECTION PROCESS</div><h3>Show us your reasoning</h3><p>Applicants will work through a challenging GR assessment. Evaluation will focus on the quality of reasoning, derivations, physical insight and ability to identify assumptions—not speed alone.</p><div class="pills"><span class="pill">MATHEMATICAL REASONING</span><span class="pill">PHYSICAL INTUITION</span><span class="pill">ORIGINALITY</span></div></article>
+</div>
+<div class="pathsteps">
+<div class="pathstep"><b>01. Learn</b><p>Use the open GR learning materials and practice problems to build the required foundations.</p></div>
+<div class="pathstep"><b>02. Demonstrate</b><p>Complete the research-readiness challenge and explain your reasoning clearly.</p></div>
+<div class="pathstep"><b>03. Discuss</b><p>Strong submissions may be invited for a follow-up discussion about interests and possible collaborative work.</p></div>
+</div>
+<div class="actions"><a class="btn" href="mailto:abedinmihsan@gmail.com?subject=Work%20With%20Us%20-%20Research%20Collaboration">EXPRESS INTEREST ↗</a><a class="btn alt" href="#gr-challenge">VIEW SAMPLE CHALLENGE</a></div>
+<p class="intro" style="margin-top:17px">Selection is based on demonstrated work and suitability for a specific project. Completing an assessment does not guarantee a research position. Application and submission tools are currently in their initial, email-based stage.</p>
+</div></section>
 <section class="section" id="contact"><div class="wrap"><div class="head"><div><div class="index">04 / CONNECT</div><h2 data-en>Contact & correspondence</h2><h2 data-bn>যোগাযোগ</h2></div></div>
 <div class="contact"><div><strong>Research & Academic Correspondence</strong><p>Government Hazi Muhammad Mohsin College · Bangladesh</p><p><a href="mailto:02redninja@gmail.com">02redninja@gmail.com</a></p><p><a href="mailto:02blackhackerman@gmail.com">02blackhackerman@gmail.com</a></p><p><a href="mailto:abedinmihsan@gmail.com">abedinmihsan@gmail.com</a></p><p><a href="https://www.facebook.com/profile.php?id=61590517303045" target="_blank" rel="noopener">Facebook Profile ↗</a></p></div><a class="btn" href="mailto:abedinmihsan@gmail.com">SEND AN EMAIL ↗</a></div></div></section>
 
