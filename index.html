@@ -216,6 +216,21 @@ footer{border-color:#28466e}
 @media(max-width:700px){
   #home.wrap.hero{aspect-ratio:420 / 220;background-size:cover;background-position:center;}
 }
+
+/* Homepage hero with a separate portrait asset */
+#home.wrap.hero{position:relative;isolation:isolate;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:28px;min-height:620px;height:auto;aspect-ratio:auto;margin:0 auto;padding:76px max(5vw,28px) 88px;overflow:hidden;background:radial-gradient(ellipse at 82% 47%,#123c70 0,transparent 42%),radial-gradient(ellipse at 68% 80%,#0c2b53 0,transparent 45%),linear-gradient(110deg,#030a17 0%,#06152b 52%,#020817 100%);}
+#home.wrap.hero:before{content:"";position:absolute;z-index:-1;right:7%;top:13%;width:35%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 50%,#02030a 0 17%,transparent 18%),radial-gradient(ellipse at 50% 50%,transparent 24%,#d6eaff 26%,#6bbdff 29%,#275d9b 33%,transparent 43%);filter:drop-shadow(0 0 28px #61b8ff88);transform:rotate(-15deg) scaleY(.48);}
+#home.wrap.hero:after{z-index:0;right:-4%;bottom:-30%;width:70%;height:65%;opacity:.48;pointer-events:none;}
+#home .hero-copy{position:relative;z-index:4;max-width:650px;}
+#home .hero-copy h1{font-size:clamp(42px,5.5vw,76px);line-height:1.06;color:#f4f7ff;margin:22px 0 16px;}
+#home .hero-copy h1 em{color:#5caeff;}
+#home .hero-role{color:#c5d7ef;font-size:clamp(13px,1.4vw,18px);letter-spacing:.12em;margin:0 0 22px;}
+#home .hero-copy .lead{color:#d4dfef;max-width:590px;font-size:15px;line-height:1.85;}
+#home .hero-portrait{position:relative;z-index:3;right:auto;bottom:auto;width:min(100%,430px);height:auto;justify-self:center;overflow:hidden;border:1px solid #83bfff66;border-radius:18px;background:#071326;box-shadow:0 24px 70px #0009,0 0 35px #4e9cff33;}
+#home .hero-portrait img{display:block;width:100%;height:auto;max-height:540px;object-fit:cover;object-position:center top;border:0;border-radius:0;filter:none;}
+#home .hero-portrait:after{display:none;}
+@media(max-width:760px){#home.wrap.hero{grid-template-columns:1fr;min-height:0;padding:52px 22px 48px;gap:34px;}#home .hero-portrait{width:min(82%,360px);grid-row:1;}#home .hero-copy h1{font-size:clamp(40px,10vw,60px);}#home.wrap.hero:before{right:8%;top:8%;width:55%;}}
+
 </style>
 </head>
 <body>
@@ -227,7 +242,16 @@ footer{border-color:#28466e}
 </nav><button class="lang" id="lang">বাংলা</button><button class="menu" id="menu" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button></div>
 </div></header>
 <main>
-<section class="wrap hero" id="home" aria-label="Homepage hero"></section>
+<section class="wrap hero" id="home" aria-label="Homepage hero">
+<div class="hero-copy">
+<div class="eyebrow">Exploring the fabric of spacetime</div>
+<h1>Mohammed <em>Mihsan</em> Abedin</h1>
+<p class="hero-role">Physics Enthusiast · Researcher · Lifelong Learner</p>
+<p class="lead">A learning and research space dedicated to General Relativity, Spacetime Geometry and Theoretical Physics. Exploring the universe from the large-scale cosmos to the deepest laws of nature.</p>
+<div class="cta"><a class="btn" href="#notes">EXPLORE MY NOTES ↗</a><a class="btn ghost" href="#research">ABOUT MY RESEARCH</a></div>
+</div>
+<div class="hero-portrait"><img src="/assets/portrait.jpg" alt="Portrait of Mihsan Abedin"></div>
+</section>
 <div class="wrap stats"><div class="stat"><b>01</b><span>Learn the foundations</span></div><div class="stat"><b>02</b><span>Challenge your reasoning</span></div><div class="stat"><b>03</b><span>Explore research together</span></div></div>
 
 <section class="block" id="about"><div class="wrap"><div class="section-head"><div><div class="section-no">01 / PROFILE</div><h2 data-en>About the researcher</h2><h2 data-bn>পরিচিতি</h2></div><p class="section-intro" data-en>A developing scientific journey built on curiosity, mathematical understanding and a search for clear physical explanations.</p><p class="section-intro" data-bn>কৌতূহল, গাণিতিক উপলব্ধি এবং স্পষ্ট ভৌত ব্যাখ্যার অনুসন্ধানে একটি চলমান যাত্রা।</p></div>
