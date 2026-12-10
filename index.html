@@ -335,6 +335,54 @@ header{background:#020817eF!important;border-bottom:1px solid #49658b88!importan
 @media(max-width:900px){#home.wrap.hero .hero-portrait{right:0!important;width:min(65%,390px)!important;height:48%!important}}
 @media(max-width:600px){#home.wrap.hero .hero-portrait{width:70%!important;height:43%!important}}
 
+
+/* Mihsan portrait — circular frame inspired by the Tawhid profile treatment */
+#home.wrap.hero{
+ display:grid!important;
+ grid-template-columns:minmax(0,1.08fr) minmax(270px,.82fr)!important;
+ align-items:center!important;
+ gap:clamp(28px,5vw,70px)!important;
+ min-height:690px!important;
+ padding:72px clamp(24px,5vw,68px)!important;
+ text-align:left!important;
+}
+#home.wrap.hero .hero-copy{position:relative!important;z-index:3!important;max-width:690px!important;text-align:left!important}
+#home.wrap.hero .hero-copy h1{max-width:720px!important;margin:24px 0 18px!important;text-align:left!important;font-size:clamp(42px,5.2vw,72px)!important}
+#home.wrap.hero .hero-copy .lead{max-width:570px!important;margin:0!important}
+#home.wrap.hero .cta{justify-content:flex-start!important}
+#home.wrap.hero .hero-portrait{
+ display:flex!important;visibility:visible!important;opacity:1!important;
+ position:relative!important;inset:auto!important;z-index:4!important;
+ width:min(100%,365px)!important;height:auto!important;aspect-ratio:1!important;
+ justify-self:center!important;align-items:center!important;justify-content:center!important;
+ padding:10px!important;overflow:visible!important;border-radius:50%!important;
+ border:1px solid rgba(217,189,131,.88)!important;
+ background:linear-gradient(145deg,rgba(217,189,131,.22),rgba(255,255,255,.025))!important;
+ box-shadow:0 24px 70px rgba(0,0,0,.58),0 0 0 8px rgba(217,189,131,.055)!important;
+ pointer-events:none!important;
+}
+#home.wrap.hero .hero-portrait:before{
+ content:"";position:absolute;inset:-14px;border:1px solid rgba(217,189,131,.30);
+ border-radius:50%;pointer-events:none;
+}
+#home.wrap.hero .hero-portrait img{
+ display:block!important;visibility:visible!important;opacity:1!important;
+ width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;
+ object-fit:cover!important;object-position:center 29%!important;
+ border:0!important;border-radius:50%!important;filter:none!important;
+}
+@media(max-width:760px){
+ #home.wrap.hero{
+  grid-template-columns:1fr!important;gap:42px!important;min-height:0!important;
+  padding:58px 22px 48px!important;text-align:center!important;
+ }
+ #home.wrap.hero .hero-copy{text-align:center!important}
+ #home.wrap.hero .hero-copy h1{text-align:center!important;font-size:clamp(40px,10.5vw,58px)!important}
+ #home.wrap.hero .hero-copy .lead{margin:0 auto!important}
+ #home.wrap.hero .cta{justify-content:center!important}
+ #home.wrap.hero .hero-portrait{grid-row:2!important;width:min(72vw,285px)!important}
+}
+
 </style>
 </head>
 <body>
@@ -354,7 +402,7 @@ header{background:#020817eF!important;border-bottom:1px solid #49658b88!importan
 <p class="lead">A learning and research space dedicated to General Relativity, Spacetime Geometry and Theoretical Physics. Exploring the universe from the large-scale cosmos to the deepest laws of nature.</p>
 <div class="cta"><a class="btn" href="#notes">EXPLORE MY NOTES ↗</a><a class="btn ghost" href="#research">ABOUT MY RESEARCH</a></div>
 </div>
-<div class="hero-portrait"><img src="/assets/portrait.jpg?v=20261210-portraitfix" loading="eager" decoding="async" alt="Portrait of Mihsan Abedin"></div>
+<div class="hero-portrait"><img id="mihsanPortrait" src="/assets/portrait.jpg?v=20261210-portraitfix" loading="eager" decoding="async" alt="Portrait of Mihsan Abedin"></div>
 </section>
 <div class="wrap stats"><div class="stat"><b>01</b><span>Learn the foundations</span></div><div class="stat"><b>02</b><span>Challenge your reasoning</span></div><div class="stat"><b>03</b><span>Explore research together</span></div></div>
 
@@ -422,5 +470,16 @@ document.getElementById('year').textContent=new Date().getFullYear();
 document.getElementById('lang').addEventListener('click',function(){const bn=document.body.classList.toggle('bn');this.textContent=bn?'English':'বাংলা';document.documentElement.lang=bn?'bn':'en';});
 document.getElementById('menu').addEventListener('click',function(){const nav=document.getElementById('navlinks');const opened=nav.classList.toggle('open');this.classList.toggle('active',opened);this.setAttribute('aria-expanded',String(opened));this.setAttribute('aria-label',opened?'Close navigation':'Open navigation');});
 document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>{document.getElementById('navlinks').classList.remove('open');const menu=document.getElementById('menu');menu.classList.remove('active');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open navigation');}));
+
+/* Load the selected portrait from its repository-stored WebP payload */
+(function(){
+ const portrait=document.getElementById('mihsanPortrait');
+ if(!portrait)return;
+ fetch('/assets/mihsan-portrait.webp.b64?v=20261210-1')
+  .then(response=>{if(!response.ok)throw new Error('Portrait asset unavailable');return response.text()})
+  .then(encoded=>{const clean=encoded.trim();if(clean)portrait.src='data:image/webp;base64,'+clean;})
+  .catch(error=>console.error('Portrait could not be loaded:',error));
+})();
+
 </script>
 </body></html>
