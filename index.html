@@ -328,6 +328,13 @@ header{background:#020817eF!important;border-bottom:1px solid #49658b88!importan
  .stats{padding:10px 8px!important}.stat{padding:10px 7px!important}.stat b{font-size:16px!important}.stat span{font-size:7px!important}
 }
 
+
+/* Portrait visibility and cache refresh */
+#home.wrap.hero .hero-portrait{display:flex!important;visibility:visible!important;opacity:1!important;position:absolute!important;z-index:8!important;right:4%!important;bottom:0!important;width:min(43%,570px)!important;height:94%!important;max-width:none!important;overflow:visible!important;align-items:flex-end!important;justify-content:center!important;background:transparent!important;pointer-events:none!important}
+#home.wrap.hero .hero-portrait img{display:block!important;visibility:visible!important;opacity:1!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:contain!important;object-position:center bottom!important;border:0!important;border-radius:0!important;filter:drop-shadow(0 14px 34px #000d)!important}
+@media(max-width:900px){#home.wrap.hero .hero-portrait{right:0!important;width:min(65%,390px)!important;height:48%!important}}
+@media(max-width:600px){#home.wrap.hero .hero-portrait{width:70%!important;height:43%!important}}
+
 </style>
 </head>
 <body>
@@ -347,7 +354,7 @@ header{background:#020817eF!important;border-bottom:1px solid #49658b88!importan
 <p class="lead">A learning and research space dedicated to General Relativity, Spacetime Geometry and Theoretical Physics. Exploring the universe from the large-scale cosmos to the deepest laws of nature.</p>
 <div class="cta"><a class="btn" href="#notes">EXPLORE MY NOTES ↗</a><a class="btn ghost" href="#research">ABOUT MY RESEARCH</a></div>
 </div>
-<div class="hero-portrait"><img src="/assets/portrait.jpg?v=20261209-2" loading="eager" decoding="async" alt="Portrait of Mihsan Abedin"></div>
+<div class="hero-portrait"><img src="/assets/portrait.jpg?v=20261210-portraitfix" loading="eager" decoding="async" alt="Portrait of Mihsan Abedin"></div>
 </section>
 <div class="wrap stats"><div class="stat"><b>01</b><span>Learn the foundations</span></div><div class="stat"><b>02</b><span>Challenge your reasoning</span></div><div class="stat"><b>03</b><span>Explore research together</span></div></div>
 
