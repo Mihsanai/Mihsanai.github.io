@@ -383,6 +383,43 @@ header{background:#020817eF!important;border-bottom:1px solid #49658b88!importan
  #home.wrap.hero .hero-portrait{grid-row:2!important;width:min(72vw,285px)!important}
 }
 
+
+/* FINAL FIX: use Mihsan's actual blazer portrait as a large hero portrait */
+#home.wrap.hero{
+ position:relative!important;display:block!important;min-height:650px!important;
+ padding:76px 3.6vw 70px!important;overflow:hidden!important;
+}
+#home.wrap.hero .hero-copy{
+ position:relative!important;z-index:5!important;max-width:690px!important;
+}
+#home.wrap.hero .hero-portrait{
+ display:flex!important;visibility:visible!important;opacity:1!important;
+ position:absolute!important;z-index:4!important;right:5%!important;bottom:0!important;
+ inset:auto 5% 0 auto!important;width:min(39%,470px)!important;height:88%!important;
+ aspect-ratio:auto!important;max-width:none!important;max-height:none!important;
+ padding:0!important;margin:0!important;overflow:hidden!important;
+ border:0!important;border-radius:0!important;background:transparent!important;
+ box-shadow:none!important;align-items:flex-end!important;justify-content:center!important;
+}
+#home.wrap.hero .hero-portrait:before,
+#home.wrap.hero .hero-portrait:after{display:none!important;content:none!important}
+#home.wrap.hero .hero-portrait img{
+ display:block!important;visibility:visible!important;opacity:1!important;
+ width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;
+ object-fit:contain!important;object-position:center bottom!important;
+ border:0!important;border-radius:0!important;filter:drop-shadow(0 14px 30px #000b)!important;
+}
+@media(max-width:760px){
+ #home.wrap.hero{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:24px!important;min-height:0!important;padding:48px 20px 0!important}
+ #home.wrap.hero .hero-copy{width:100%!important;text-align:left!important}
+ #home.wrap.hero .hero-portrait{
+  position:relative!important;inset:auto!important;align-self:center!important;
+  width:min(78vw,330px)!important;height:350px!important;max-height:none!important;
+  margin:0 auto!important;overflow:hidden!important;
+ }
+ #home.wrap.hero .hero-portrait img{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center bottom!important}
+}
+
 </style>
 </head>
 <body>
